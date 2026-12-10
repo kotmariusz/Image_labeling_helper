@@ -1,0 +1,8 @@
+PyQt5>=5.15        # skip if your Spyder/Anaconda already has PyQt5 (it does with Anaconda)
+numpy
+pillow
+scikit-learn>=1.3  # 1.3+ includes HDBSCAN
+torch              # CPU version is fine; see README for the install command
+torchvision
+# optional: nicer 2D map
+# umap-learn
